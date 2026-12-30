@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Powder Hour event makeup</title>
+<meta name="claude:search" content="Website for a mobile event makeup artist called Powder Hour. Visitors try four makeup looks on an illustrated face in eight skin tones, plan the order and timing for a group getting ready, see an estimate, and write a booking enquiry. Bold pink, lipstick red and wine poster style. Also called a makeup artist site, bridal beauty booking page or small business landing page.">
+<meta name="description" content="Event makeup at your home, hotel or venue. Try a look, plan the timing for your group, see an estimate and ask about your date.">
+<meta name="theme-color" content="#f8b7c6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Powder Hour event makeup">
+<meta property="og:description" content="Weddings, black tie, parties and shoots. Plan your timing and ask about your date.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/yeseva-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-look="wedding">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="logo" href="#home">Powder Hour</a>
+  <nav aria-label="Main">
+    <a href="#occasions">Occasions</a>
+    <a href="#plan">Plan your timing</a>
+    <a href="#prepare">Prepare</a>
+    <a href="#questions">Questions</a>
+  </nav>
+  <a class="btn small" href="#enquire">Ask about a date</a>
+</header>
+
+<main id="main">
+
+<section class="hero" id="home">
+  <div class="intro">
+    <h1>Event makeup that comes to you</h1>
+    <p>Weddings, black tie, parties and shoots. I set up where you’re getting ready, work through everyone on a timed plan, and finish with time to spare.</p>
+    <p class="acts"><a class="btn" href="#plan">Plan your timing</a> <a class="plain" href="#occasions">See prices</a></p>
+  </div>
+
+  <div class="chart">
+    <svg id="face" viewBox="0 0 800 860" role="img" aria-label="Illustrated face with closed eyes, wearing the selected makeup look">
+      <defs>
+        <clipPath id="cf"><path d="M400 118C520 118 594 214 594 366C594 486 562 588 494 664C458 704 428 722 400 722C372 722 342 704 306 664C238 588 206 486 206 366C206 214 280 118 400 118Z"/></clipPath>
+        <clipPath id="cl"><path id="lipshape" d="M322 604C344 594 364 577 382 577C391 577 396 582 400 584C404 582 409 577 418 577C436 577 456 594 478 604C462 634 434 654 400 654C366 654 338 634 322 604Z"/></clipPath>
+        <radialGradient id="gc"><stop offset="0" stop-color="var(--cheek)" stop-opacity=".78"/><stop offset=".5" stop-color="var(--cheek)" stop-opacity=".42"/><stop offset="1" stop-color="var(--cheek)" stop-opacity="0"/></radialGradient>
+        <radialGradient id="gl"><stop offset="0" stop-color="var(--glow)" stop-opacity=".95"/><stop offset="1" stop-color="var(--glow)" stop-opacity="0"/></radialGradient>
+        <linearGradient id="gd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--lid)" stop-opacity=".1"/><stop offset=".45" stop-color="var(--lid)" stop-opacity=".85"/><stop offset="1" stop-color="var(--lid2)"/></linearGradient>
+        <g id="eye">
+          <g class="mk m1">
+            <path fill="url(#gd)" d="M362 420C352 380 324 352 284 350C250 349 224 362 206 386C218 402 232 412 244 414C280 446 336 446 362 420Z"/>
+          </g>
+          <path class="crease" d="M356 398C336 372 288 366 246 394"/>
+          <path class="bareline" d="M246 412C278 446 334 446 362 420"/>
+          <g class="mk m2">
+            <path class="liner" d="M364 418C338 440 284 440 250 408C240 402 228 392 214 376C222 398 232 412 246 420C280 452 340 450 364 418Z"/>
+            <path class="lash" d="M240 412Q226 424 206 421M251 422Q237 439 214 440M263 430Q251 451 229 456M276 437Q266 460 246 468M290 441Q283 466 266 477M304 443Q301 469 288 482M318 442Q319 467 309 481M331 440Q336 461 330 476M344 435Q351 452 349 466"/>
+          </g>
+          <path class="brow" d="M366 322C330 296 268 284 212 326C262 304 318 312 362 342C370 338 372 328 366 322Z"/>
+        </g>
+      </defs>
+
+      <g class="acc a-wedding">
+        <path class="veil" d="M400 14C230 6 96 120 84 320C74 480 20 620 8 860L792 860C780 620 726 480 716 320C704 120 570 6 400 14Z"/>
+        <path class="fold" d="M112 330C104 500 62 640 56 860M688 330C696 500 738 640 744 860"/>
+      </g>
+      <path class="hair" d="M400 34C230 24 142 140 132 300C124 430 60 500 74 640C84 744 130 800 118 860L682 860C670 800 716 744 726 640C740 500 676 430 668 300C658 140 570 24 400 34Z"/>
+      <path class="hairlight" d="M160 330C150 450 96 520 108 640C116 730 156 780 152 860M196 520C160 590 150 650 170 730C184 786 184 820 180 860M640 330C652 450 704 520 692 640C684 730 644 780 648 860M604 520C640 590 650 650 630 730C616 786 616 820 620 860"/>
+      <path class="skin" d="M322 620L322 742C318 786 238 806 164 860L636 860C562 806 482 786 478 742L478 620Z"/>
+      <path class="shade" d="M322 676C352 724 388 744 418 738C446 732 466 712 478 690L478 742C482 786 562 806 636 860L500 860C470 800 350 790 322 742Z"/>
+      <path class="collar" d="M372 846C340 834 290 830 250 838M428 846C460 834 510 830 550 838"/>
+
+      <path class="skin" d="M400 118C520 118 594 214 594 366C594 486 562 588 494 664C458 704 428 722 400 722C372 722 342 704 306 664C238 588 206 486 206 366C206 214 280 118 400 118Z"/>
+      <g clip-path="url(#cf)">
+        <path class="shade" d="M610 180C560 300 566 420 548 500C528 590 470 660 392 740L640 740Z"/>
+        <path class="shade" d="M206 90L594 90L594 240C540 190 460 170 400 150C330 176 250 200 206 260Z"/>
+        <g class="mk m3">
+          <ellipse cx="262" cy="512" rx="100" ry="66" transform="rotate(-24 262 512)" fill="url(#gc)"/>
+          <ellipse cx="538" cy="512" rx="100" ry="66" transform="rotate(24 538 512)" fill="url(#gc)"/>
+          <ellipse cx="240" cy="464" rx="52" ry="17" transform="rotate(-30 240 464)" fill="url(#gl)"/>
+          <ellipse cx="560" cy="464" rx="46" ry="14" transform="rotate(30 560 464)" fill="url(#gl)" opacity=".6"/>
+        </g>
+      </g>
+
+      <path class="shade" d="M424 392C426 450 434 490 446 516C450 538 436 548 418 544C410 552 396 552 388 546C404 546 420 536 420 512C420 470 414 430 424 392Z"/>
+      <path class="nose" d="M356 524C350 540 360 548 372 543C380 552 392 555 400 555C408 555 420 552 428 543C440 548 450 540 444 524"/>
+      <ellipse cx="393" cy="508" rx="9" ry="19" fill="url(#gl)"/>
+
+      <use href="#eye"/>
+      <use href="#eye" transform="translate(800 0) scale(-1 1)"/>
+
+      <path class="lipbare" d="M322 604C344 594 364 577 382 577C391 577 396 582 400 584C404 582 409 577 418 577C436 577 456 594 478 604C462 634 434 654 400 654C366 654 338 634 322 604Z"/>
+      <g class="mk m4" clip-path="url(#cl)">
+        <rect class="lip" x="310" y="560" width="180" height="110"/>
+        <path class="lipdark" d="M322 604C350 600 372 602 384 606C392 609 408 609 416 606C428 602 450 600 478 604C456 594 436 577 418 577C409 577 404 582 400 584C396 582 391 577 382 577C364 577 344 594 322 604Z"/>
+        <path class="lipshine" d="M362 626C382 634 410 634 428 626C418 640 376 640 362 626Z"/>
+      </g>
+      <path class="lipline" d="M318 603C350 600 372 602 384 606C392 610 408 610 416 606C428 602 450 600 482 603"/>
+      <path class="shade" d="M372 668C388 676 412 676 428 668C416 686 384 686 372 668Z"/>
+
+      <path class="hair" d="M400 62C290 66 214 150 196 300C190 356 192 410 200 448C176 400 162 330 170 260C186 120 280 44 400 50C520 44 614 120 630 260C638 330 624 400 600 448C608 410 610 356 604 300C564 190 482 112 400 104C318 112 236 190 212 296C224 170 300 78 400 62Z"/>
+      <path class="hair" d="M400 60C300 74 206 190 206 372C214 262 284 176 400 126C516 176 586 262 594 372C594 190 500 74 400 60Z"/>
+      <path class="hairlight" d="M386 74C300 92 228 160 206 270M390 92C330 110 262 160 230 224M414 74C500 92 572 160 594 270M410 92C470 110 538 160 570 224"/>
+
+      <g class="acc a-wedding">
+        <g class="pearl"><circle cx="262" cy="136" r="11"/><circle cx="288" cy="112" r="13"/><circle cx="318" cy="92" r="14"/><circle cx="350" cy="78" r="15"/><circle cx="384" cy="70" r="16"/><circle cx="420" cy="70" r="16"/><circle cx="454" cy="79" r="15"/><circle cx="485" cy="93" r="14"/><circle cx="514" cy="113" r="13"/><circle cx="539" cy="137" r="11"/><circle cx="196" cy="560" r="17"/><circle cx="604" cy="560" r="17"/></g>
+      </g>
+      <g class="acc a-blacktie">
+        <g class="gem"><path d="M196 530L210 556L196 582L182 556Z"/><path d="M196 588L214 640L196 712L178 640Z"/><path d="M604 530L618 556L604 582L590 556Z"/><path d="M604 588L622 640L604 712L586 640Z"/></g>
+        <path class="facet" d="M196 588L196 712M178 640L214 640M604 588L604 712M586 640L622 640"/>
+      </g>
+      <g class="acc a-party">
+        <g class="hoop"><circle cx="190" cy="606" r="50"/><circle cx="610" cy="606" r="50"/></g>
+        <g class="gems"><circle cx="232" cy="474" r="8"/><circle cx="256" cy="492" r="6"/><circle cx="282" cy="502" r="7"/><circle cx="310" cy="505" r="5"/><circle cx="568" cy="474" r="8"/><circle cx="544" cy="492" r="6"/><circle cx="518" cy="502" r="7"/><circle cx="490" cy="505" r="5"/></g>
+      </g>
+      <g class="acc a-camera">
+        <g class="gem"><circle cx="198" cy="556" r="13"/><circle cx="602" cy="556" r="13"/></g>
+      </g>
+    </svg>
+    <dl class="notes">
+      <div class="n-eyes"><dt>Eyes</dt><dd id="n-eyes">Rose taupe, soft lash</dd></div>
+      <div class="n-cheeks"><dt>Cheeks</dt><dd id="n-cheeks">Cream blush, set lightly</dd></div>
+      <div class="n-lips"><dt>Lips</dt><dd id="n-lips">Long-wear rose</dd></div>
+    </dl>
+  </div>
+
+  <div class="tryon">
+    <fieldset class="looks"><legend>Try a look</legend><div id="looks"></div></fieldset>
+    <fieldset class="tones"><legend>Skin tone</legend><div id="tones"></div></fieldset>
+    <p class="madeof" id="madeof"></p>
+    <button class="bare" id="bare" type="button" aria-pressed="false">Show bare skin</button>
+  </div>
+</section>
+
+<section class="occasions band" id="occasions">
+  <div class="wrap">
+    <h2>Occasions and prices</h2>
+    <p class="lead">Priced per person, so you only pay for the faces in the room.</p>
+    <ul id="services"></ul>
+    <p class="sample" data-draft hidden>Prices and times on this page are samples until the studio confirms them.</p>
+  </div>
+</section>
+
+<section class="plan band" id="plan">
+  <div class="wrap">
+    <h2>Plan your timing</h2>
+    <p class="lead">Tell me when you need to be ready. This works backwards to when I arrive and who sits down when.</p>
+    <div class="planner">
+      <form id="planform">
+        <fieldset class="seg"><legend>Occasion</legend><div id="p-occ"></div></fieldset>
+        <label class="field" for="p-ready">Everyone ready by<input id="p-ready" type="time" step="300" required></label>
+        <div id="p-people" class="steppers" role="group" aria-label="How many people"></div>
+        <fieldset class="seg two"><legend>Artists</legend><div>
+          <label><input type="radio" name="artists" id="p-a1" value="1" checked><span>One</span></label>
+          <label><input type="radio" name="artists" id="p-a2" value="2"><span>Two, faster</span></label>
+        </div></fieldset>
+        <label class="check" id="p-trialrow" for="p-trial"><input id="p-trial" type="checkbox"><span>Add a trial beforehand</span><b id="p-trialprice"></b></label>
+      </form>
+      <div class="result">
+        <div class="sum" aria-live="polite">
+          <p><span>I arrive at</span><strong id="r-arrive"></strong></p>
+          <p><span>Estimate</span><strong id="r-total"></strong></p>
+        </div>
+        <p class="warn" id="r-warn" role="status" hidden></p>
+        <ol id="r-rows" class="rows" aria-label="Running order"></ol>
+        <p class="foot"><a class="btn" href="#enquire" id="useplan">Use this plan in my enquiry</a><span>Travel is quoted once I know the address.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery band" id="gallery" hidden>
+  <div class="wrap"><h2>Recent work</h2>
+    <div class="slides" id="slides" tabindex="0" aria-label="Client photos"></div>
+    <p class="arrows"><button type="button" class="btn ghost" id="g-prev">Previous</button> <button type="button" class="btn ghost" id="g-next">Next</button></p>
+  </div>
+</section>
+
+<section class="prepare band" id="prepare">
+  <div class="wrap">
+    <h2>What to do before I arrive</h2>
+    <ol class="steps">
+      <li><h3>Three weeks before</h3><p>Trial, if you’ve booked one. Bring photos you like and wear a top near the colour of your outfit.</p></li>
+      <li><h3>One week before</h3><p>Finish facials, peels and waxing now, so any redness has time to settle. Don’t start new skincare.</p></li>
+      <li><h3>The night before</h3><p>Cleanse, moisturise and sleep. Skip self-tan on your face, and drink some water.</p></li>
+      <li><h3>That morning</h3><p>Clean face, light moisturiser, hair up. Clear a table by a window and a plug socket.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="kit" id="about">
+  <div class="words">
+    <h2>One kit, cleaned between every face</h2>
+    <p>I bring the chair, the light and everything in the case. You bring yourself, and the outfit.</p>
+    <ul>
+      <li><h3>Your shade, matched on the day</h3><p>Foundation is mixed at your jawline in daylight, for every skin tone.</p></li>
+      <li><h3>Sensitive skin</h3><p>Tell me about allergies in your enquiry. I’ll send the ingredients and can patch test at the trial.</p></li>
+      <li><h3>Clean tools</h3><p>Fresh brushes for each person, and disposable applicators for lashes and lips.</p></li>
+    </ul>
+  </div>
+  <svg viewBox="0 0 640 620" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <rect width="640" height="620" fill="#f8b7c6"/>
+    <g transform="rotate(-14 320 330)">
+      <rect x="96" y="206" width="420" height="250" rx="22" fill="#e08da1"/>
+      <rect x="82" y="190" width="420" height="250" rx="22" fill="#3b0719"/>
+      <rect x="98" y="206" width="388" height="218" rx="12" fill="#54122a"/>
+      <g id="pans"></g>
+    </g>
+    <g transform="rotate(22 500 220)">
+      <path d="M482 72h76v210h-76z" fill="#e08da1" transform="translate(14 16)"/>
+      <path d="M494 24C494-6 540-24 548 16V150H494Z" fill="#d3122f"/>
+      <path d="M494 24C494 4 512-8 526-8C512 10 510 30 510 150H494Z" fill="#ee3b52"/>
+      <rect x="486" y="126" width="70" height="60" fill="#f0c36a"/><rect x="486" y="126" width="18" height="60" fill="#fbe3ab"/>
+      <rect x="476" y="182" width="90" height="140" rx="4" fill="#3b0719"/><rect x="486" y="182" width="12" height="140" fill="#6d1a38"/>
+    </g>
+    <g transform="rotate(-14 320 330) translate(34 -34)">
+      <rect x="60" y="560" width="330" height="26" rx="13" fill="#e08da1"/>
+      <rect x="40" y="540" width="300" height="26" rx="13" fill="#fff"/><rect x="40" y="556" width="300" height="10" rx="5" fill="#f3dbe1"/>
+      <path d="M336 534L398 526V580L336 572Z" fill="#f0c36a"/><path d="M336 562L398 566V580L336 572Z" fill="#c9963c"/>
+      <path d="M396 526C450 496 506 510 522 552C506 596 450 608 396 580Z" fill="#54122a"/>
+      <path d="M462 505C496 508 514 526 522 552C514 580 496 596 462 600C480 570 480 534 462 505Z" fill="#d3122f"/>
+    </g>
+    <circle cx="144" cy="134" r="92" fill="#e08da1"/><circle cx="130" cy="118" r="92" fill="#f0c36a"/><path d="M130 26A92 92 0 0 0 65 183L195 53A92 92 0 0 0 130 26Z" fill="#fbe3ab"/><circle cx="130" cy="118" r="76" fill="#3b0719"/><circle cx="130" cy="118" r="66" fill="#ee6a83"/><path d="M130 52A66 66 0 0 0 83 165L177 71A66 66 0 0 0 130 52Z" fill="#f58ea1"/>
+  </svg>
+</section>
+
+<section class="reviews band" id="reviews" hidden>
+  <div class="wrap"><h2>From clients</h2><div id="quotes"></div></div>
+</section>
+
+<section class="questions band" id="questions">
+  <div class="wrap split">
+    <h2>Questions people ask first</h2>
+    <div>
+      <details open><summary>How do I hold a date?</summary><p>Send an enquiry with the date and rough numbers. If I’m free, I’ll reply with a written quote. The date is yours once you’ve paid the deposit on that quote.</p></details>
+      <details><summary>Do I need a trial?</summary><p>For a wedding, I recommend it. You see the look in daylight, wear it for the day, and change anything you don’t love. For other events most people skip it.</p></details>
+      <details><summary>What if someone joins or drops out?</summary><p>Tell me as early as you can and I’ll send a new running order. Adding people on the morning only works if there’s spare time in the plan.</p></details>
+      <details><summary>Will it last all day?</summary><p>I choose long-wear products and set them for heat, tears and dancing. You’ll keep a small pouch with your lip colour and blotting paper.</p></details>
+      <details><summary>Can you work around glasses, contact lenses or a head covering?</summary><p>Yes. Mention it in your enquiry, along with anything else that helps you feel comfortable, such as a private room.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="enquire band" id="enquire">
+  <div class="wrap split">
+    <div>
+      <h2>Ask about your date</h2>
+      <p class="lead">Your plan is attached, so a name, email and date are enough.</p>
+      <div class="ticket" aria-live="polite">
+        <h3 id="t-occ"></h3>
+        <dl id="t-lines"></dl>
+        <a href="#plan">Change the plan</a>
+      </div>
+    </div>
+    <div>
+      <form id="enq" novalidate>
+        <div class="pair">
+          <label class="field" for="e-name">Your name<input id="e-name" name="name" autocomplete="name" required maxlength="100" data-msg="Enter your name so I know who to reply to."></label>
+          <label class="field" for="e-email">Email<input id="e-email" name="email" type="email" autocomplete="email" required maxlength="200" data-msg="Enter a full email address, like name@example.com."></label>
+          <label class="field" for="e-date">Event date<input id="e-date" name="date" type="date" required data-msg="Choose a date from today onwards."></label>
+          <label class="field" for="e-phone">Phone, if you’d like a call<input id="e-phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+        </div>
+        <label class="field" for="e-place">Where you’ll be getting ready<input id="e-place" name="place" maxlength="200" placeholder="Hotel, venue or neighbourhood"></label>
+        <label class="field" for="e-msg">Anything I should know<textarea id="e-msg" name="message" rows="4" maxlength="2000" placeholder="Allergies, a look you love, access or parking"></textarea></label>
+        <p class="trap" aria-hidden="true"><label for="e-web">Leave this empty<input id="e-web" name="website" tabindex="-1" autocomplete="off"></label></p>
+        <button class="btn" id="e-send" type="submit">Send enquiry</button>
+        <p class="fine">Used only to answer you. <button type="button" class="link" id="openpriv">How your details are handled</button></p>
+        <p class="formerr" id="e-err" role="alert" hidden></p>
+      </form>
+      <div class="done" id="done" tabindex="-1" hidden></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <p class="big">Powder Hour</p>
+    <div class="cols">
+      <p id="f-area"></p>
+      <p><a id="f-email"></a><br><a id="f-phone"></a></p>
+      <p id="f-links"><a href="#plan">Plan your timing</a><br><a href="#enquire">Ask about a date</a></p>
+    </div>
+  </div>
+</footer>
+
+<dialog id="priv" aria-labelledby="privh">
+  <h2 id="privh">How your details are handled</h2>
+  <p>The enquiry form collects your name, email, event date and anything else you choose to add. It’s used to reply, quote and prepare for your booking.</p>
+  <p>If you mention an allergy or skin condition, it’s used only to choose safe products for you.</p>
+  <p>While you fill in the form, a draft is kept in this browser tab and cleared when you close it. This page sets no tracking cookies.</p>
+  <p>To see or delete what’s held about you, write to <span id="priv-email"></span>.</p>
+  <button type="button" class="btn" id="closepriv">Close</button>
+</dialog>
+
+<noscript><p class="nojs">Turn on JavaScript to use the planner and the enquiry form.</p></noscript>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
